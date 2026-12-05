@@ -3,6 +3,7 @@
 	"changelog": "@changesets/cli/changelog",
 	"commit": false,
 	"fixed": [],
+	"format": false,
 	"linked": [],
 	"access": "public",
 	"baseBranch": "main",
