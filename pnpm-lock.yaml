@@ -253,8 +253,8 @@ importers:
   packages/color-map:
     devDependencies:
       '@colordx/core':
-        specifier: 7.6.0
-        version: 7.6.0
+        specifier: 7.6.1
+        version: 7.6.1
       '@size-limit/preset-small-lib':
         specifier: ^14.3.0
         version: 14.3.0(size-limit@14.3.0)
@@ -307,8 +307,8 @@ importers:
   packages/compare:
     devDependencies:
       '@colordx/core':
-        specifier: 7.6.0
-        version: 7.6.0
+        specifier: 7.6.1
+        version: 7.6.1
       '@size-limit/preset-small-lib':
         specifier: ^14.3.0
         version: 14.3.0(size-limit@14.3.0)
@@ -768,8 +768,8 @@ packages:
     resolution: {integrity: sha512-dlT1m5e/0yUL0kRNcQn7yGLVThkgbB0Ga/1AmfDDC/8ik6AIiSf2QLQO2zPYvefsHP0aFgxO93cVLCCfDp7kzQ==}
     engines: {node: '>= 20.12.0'}
 
-  '@colordx/core@7.6.0':
-    resolution: {integrity: sha512-I0GzHX+4cH2kbCBk/qwbghnlKnmURE8X3TcSPPHpuwHnmIRQkusoll//W6gnXA19xcSe0uxxgm7t4MtU3KY71g==}
+  '@colordx/core@7.6.1':
+    resolution: {integrity: sha512-sp827Ru6AUeNPUvpdxtjONhD+YZxsM1ilwSP4f5rSt6XHMtfOK9OhavfjHik0iwfJKXNRmveEtcbQujA42y07Q==}
     engines: {node: '>=18'}
 
   '@commitlint/cli@21.2.1':
@@ -4408,7 +4408,7 @@ snapshots:
       fast-wrap-ansi: 0.2.2
       sisteransi: 1.0.5
 
-  '@colordx/core@7.6.0': {}
+  '@colordx/core@7.6.1': {}
 
   '@commitlint/cli@21.2.1(@types/node@26.2.0)(conventional-commits-parser@7.1.2)(typescript@7.0.2)':
     dependencies:
