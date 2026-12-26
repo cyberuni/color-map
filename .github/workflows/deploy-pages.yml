@@ -5,41 +5,14 @@ on:
     branches: [main]
   workflow_dispatch:
 
-permissions:
-  contents: read
-  pages: write
-  id-token: write
-
-concurrency:
-  group: pages
-  cancel-in-progress: false
+permissions: {}
 
 jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v7
-      - uses: pnpm/action-setup@v6
-      - uses: actions/setup-node@v7
-        with:
-          node-version: '26'
-          cache: pnpm
-      - uses: actions/configure-pages@v6
-      - run: pnpm install --frozen-lockfile
-      # Through turbo, not `pnpm web build`: the site imports color-map's subpath exports, which
-      # exist only after color-map is built. Turbo builds that dependency first, the same way
-      # the pull request workflow's root build does, so a green PR build is a green deploy build.
-      - run: pnpm exec turbo run build --filter=website
-      - uses: actions/upload-pages-artifact@v5
-        with:
-          path: apps/website/dist
-
   deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
-    steps:
-      - id: deploy
-        uses: actions/deploy-pages@v5
+    uses: repobuddy/.github/.github/workflows/pnpm-pages-deploy.yml@v2
+    permissions:
+      contents: write # push to gh-pages
+    with:
+      publish-dir: apps/website/dist
+      build-command: pnpm exec turbo run build --filter=website
+      node-version: '26'
