@@ -5,7 +5,7 @@ import { defineConfig } from 'astro/config'
 
 export default defineConfig({
 	site: 'https://cyberuni.github.io',
-	base: '/color-map/',
+	base: process.env.SITE_BASE ?? '/color-map/',
 	// Astro 7's native Markdown processor applies GitHub-Flavored Markdown by default for both `.md`
 	// and `.mdx`, so pipe tables render the same in every page without an explicit remark-gfm plugin.
 	// (The old `markdown.remarkPlugins: [remarkGfm]` workaround is deprecated in v7 and no longer needed.)
