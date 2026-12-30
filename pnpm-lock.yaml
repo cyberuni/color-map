@@ -213,8 +213,8 @@ importers:
         specifier: ^2.10.9
         version: 2.10.9
       universal-plugin:
-        specifier: 0.23.0
-        version: 0.23.0
+        specifier: 0.28.0
+        version: 0.28.0
 
   apps/website:
     dependencies:
@@ -861,6 +861,11 @@ packages:
     resolution: {integrity: sha512-9rQHijqB2Rq6qOEC/xHaA6aPlsKGi5kmCQW50O1asn9g63XFeD5NmBwysriistW5Xx0JPafyD/TA7yk2S3pXGQ==}
     engines: {node: '>=14'}
 
+  '@cyberuni/upx@0.4.0':
+    resolution: {integrity: sha512-PTFT6xZdLKir876CAtrppVymMZErxd9n0DCG/xSXszCpIc3A7ACnAKxSPNiUSDotVLQsdd19cx9vVa24dZPBQA==}
+    engines: {node: '>=22'}
+    hasBin: true
+
   '@emmetio/abbreviation@2.3.3':
     resolution: {integrity: sha512-mgv58UrU3rh4YgbE/TzgLQwJ3pFsHHhCLqY20aJq+9comytTXUDNGG/SMtSeMJdkpxgXSXunBGLD8Boka3JyVA==}
 
@@ -1184,11 +1189,6 @@ packages:
     resolution: {integrity: sha512-dFxQSl+lYZ5Wc9TVUxrSwze9vwC6IBpg4zcbxJkLiZPPnYLX95Zvp9zC+ChPRmc2QpyVzqH4eGnxKzHaVZ1A7Q==}
     peerDependencies:
       '@biomejs/biome': '>= 2'
-
-  '@repobuddy/upx@0.2.0':
-    resolution: {integrity: sha512-uoiPhl9RkZGH9DqIZbsFDdcljmmZEemLNwSB0ZJFcqYs/rq86kFZEb//YFw9NNmHt+jlHtSCwIoAGAaIe4q0Vw==}
-    engines: {node: '>=22'}
-    hasBin: true
 
   '@rolldown/binding-android-arm-eabi@1.2.16':
     resolution: {integrity: sha512-ia3DwAs0OsMGS7+IConptSiyk9pEXkOx/AbJ2n/lAGxH3QkWQus1t8d7gnAT38FCU2sQu8lUbeR6AiZFv4JxaA==}
@@ -3544,8 +3544,8 @@ packages:
   unist-util-visit@5.2.0:
     resolution: {integrity: sha512-fpsYs/VVoZxfGY9/j3FQpZmN8wdLJaV1Pt38AaJNZu9uKIHcFU3halCdBveEq1HGKO1OEfJY65w1zvoFV1b3qQ==}
 
-  universal-plugin@0.23.0:
-    resolution: {integrity: sha512-LQnmMwB7Y1uUjpIht1UFFwYfDspeT5ARR9FEbqmFICziTxsKUlDXp/+7K13IKi0cVxmCpV4Q2rcgnNhogsFhRQ==}
+  universal-plugin@0.28.0:
+    resolution: {integrity: sha512-Pga5/o1R5FcayjQ/b1q6Zzqf7rv/scl7Z2W/pxrLjgsdMW23ZM1XtXOFs3k6exumfcf/baePaBp0MAXoq5RNSg==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -4531,6 +4531,8 @@ snapshots:
 
   '@ctrl/tinycolor@4.2.2': {}
 
+  '@cyberuni/upx@0.4.0': {}
+
   '@emmetio/abbreviation@2.3.3':
     dependencies:
       '@emmetio/scanner': 1.0.4
@@ -4809,10 +4811,6 @@ snapshots:
   '@repobuddy/biome@2.3.1(@biomejs/biome@2.5.7)':
     dependencies:
       '@biomejs/biome': 2.5.7
-
-  '@repobuddy/upx@0.2.0':
-    dependencies:
-      semver: 7.8.5
 
   '@rolldown/binding-android-arm-eabi@1.2.16':
     optional: true
@@ -7115,9 +7113,9 @@ snapshots:
       unist-util-is: 6.0.1
       unist-util-visit-parents: 6.1.0
 
-  universal-plugin@0.23.0:
+  universal-plugin@0.28.0:
     dependencies:
-      '@repobuddy/upx': 0.2.0
+      '@cyberuni/upx': 0.4.0
       rolldown: 1.2.16
 
   unpartial@1.0.5: {}
