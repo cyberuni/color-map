@@ -316,8 +316,8 @@ importers:
         specifier: 1.1.11
         version: 1.1.11
       chroma-js:
-        specifier: 3.3.0
-        version: 3.3.0
+        specifier: 3.3.1
+        version: 3.3.1
       color-map:
         specifier: workspace:*
         version: link:../color-map
@@ -2081,8 +2081,8 @@ packages:
     resolution: {integrity: sha512-TQMmc3w+5AxjpL8iIiwebF73dRDF4fBIieAqGn9RGCWaEVwQ6Fb2cGe31Yns0RRIzii5goJ1Y7xbMwo1TxMplw==}
     engines: {node: '>= 20.19.0'}
 
-  chroma-js@3.3.0:
-    resolution: {integrity: sha512-afEEP0zHO4dxwrqTllKSFWs83+u+htEsmyvSe8IPjKjrfy3qmNk+vpWAdpbA2fJa14LTgkGyemC74J6v3HSUZA==}
+  chroma-js@3.3.1:
+    resolution: {integrity: sha512-OzGdylIgK3a5XZHrWxpajE9AbyclNjz0Uo5sT6z+RD5e5vGwyvohhFV/ddU+v41cEGxc4kcN5AyV0R6lYdz6MA==}
 
   ci-info@4.4.0:
     resolution: {integrity: sha512-77PSwercCZU2Fc4sX94eF8k8Pxte6JAwL4/ICZLFjJLqegs7kCuAsqqj/70NQF6TvDpgFjkubQB2FW2ZZddvQg==}
@@ -5550,7 +5550,7 @@ snapshots:
     dependencies:
       readdirp: 5.1.1
 
-  chroma-js@3.3.0: {}
+  chroma-js@3.3.1: {}
 
   ci-info@4.4.0: {}
 
